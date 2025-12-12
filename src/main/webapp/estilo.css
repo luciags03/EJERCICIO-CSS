@@ -1,0 +1,20 @@
+@charset "UTF-8";
+
+/* etiquetas */
+
+.fondo{
+	
+	background-color: rgb(128, 0, 255)
+}
+
+.texto{
+	color: white;
+}
+
+
+#imagen2 { 
+	filter: grayscale(100%)
+}
+#imagen3 { 
+	filter:drop-shadow(25px 15px 5px green);
+}
